@@ -1,0 +1,18 @@
+{
+    "criteria": {
+        "eat_holy_potato_3": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "potato",
+                    "components": {
+                        "item_model": "infused_potatoes:holy_potato_3"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "infused_potatoes:holy_potato/t3/t3_function"
+    }
+}

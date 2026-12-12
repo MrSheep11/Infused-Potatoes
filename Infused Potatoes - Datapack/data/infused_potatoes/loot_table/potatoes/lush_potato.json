@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+            "custom_name":[{"text":"L","italic":false,"color":"#5fbd3d"},{"text":"u","italic":false,"color":"#5db93e"},{"text":"s","italic":false,"color":"#5ab43f"},{"text":"h","italic":false,"color":"#58af40"},{"text":" ","italic":false,"color":"#55ab41"},{"text":"P","italic":false,"color":"#53a742"},{"text":"o","italic":false,"color":"#51a243"},{"text":"t","italic":false,"color":"#4e9e44"},{"text":"a","italic":false,"color":"#4c9945"},{"text":"t","italic":false,"color":"#499546"},{"text":"o","italic":false,"color":"#479047"}],
+            
+            "lore": [[{"italic":false,"color":"white","text":""}],[{"italic":false,"color":"white","text":""},{"bold":true,"text":"Passives"}],[{"italic":false,"color":"white","text":""},{"color":"gray","text":"- None"}],[{"italic":false,"color":"white","text":""}],[{"italic":false,"color":"white","text":""},{"color":"white","bold":true,"text":"Abilities"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":" - When Consumed, shoot a azalea leaf in"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"   front of you, that carrys nearbye entitys"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"   along with it. ","extra":[{"italic":true,"text":"(A great tool to escape dangerous"}]}],[{"italic":false,"color":"white","text":""},{"color":"gold","italic":true,"text":"   scenarios.)"}]],
+
+            "food":{"can_always_eat": true, "nutrition": 1, "saturation": 1},
+            "item_model": "infused_potatoes:lush_potato",
+            "consumable":{"animation":"none", "consume_seconds":100000000000000, "has_consume_particles":false},
+            "custom_data": "{impulse_gem:1b}"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

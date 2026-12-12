@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "GHG",
+        "HPH",
+        "GTG"
+    ],
+    "key": {
+        "P": "test_instance_block",
+        "G": "gold_ingot",
+        "H": "honeycomb",
+        "T": "ghast_tear"
+    },
+    "result": {
+        "id": "minecraft:potato",
+        "components": {
+            "custom_name": [{"text":"Holy Potato","italic":false,"color":"#ffd500"}],
+            "food": {"can_always_eat":true,"nutrition":1,"saturation":1},
+            "consumable": {"on_consume_effects":[{"type":"apply_effects","effects":[{"id":"regeneration","duration":200,"amplifier":2}]},{"type":"apply_effects","effects":[{"id":"instant_health","duration":1,"amplifier":1}]},{"type":"apply_effects","effects":[{"id":"speed","duration":300,"amplifier":2}]}]},
+            "lore": [[{"italic":false,"color":"white","text":""}],[{"italic":false,"color":"white","text":""},{"bold":true,"text":"Passives"}],[{"italic":false,"color":"white","text":""},{"color":"red","text":"  - Regeneration II","extra":[{"italic":true,"text":" "},"(10s)"]}],[{"italic":false,"color":"white","text":""},{"color":"green","text":"  - Instant Health I"}],[{"italic":false,"color":"white","text":""},{"color":"aqua","text":"  - Speed II","extra":[{"italic":true,"text":" "},"(15s)"]}],[{"italic":false,"color":"white","text":""}],[{"italic":false,"color":"white","text":""},{"color":"white","bold":true,"text":"Abilities"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"  - Form a shockwave of clouds and strike"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"    nearby enemies with lightning, poisoning"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"    them with slowness II and weakness II"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"    for 10 seconds."}],[{"italic":false,"color":"white","text":""}]],
+            "item_model": "infused_potatoes:holy_potato_3"
+            
+        },
+        "count": 1
+    }
+}

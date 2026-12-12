@@ -1,0 +1,32 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ATA",
+        "MPM",
+        "SWS"
+    ],
+    "key": {
+        "P": "test_instance_block",
+        "S": "fermented_spider_eye",
+        "A": "amethyst_shard",
+        "M": "magma_cream",
+        "T": "ghast_tear",
+        "W": "glistering_melon_slice"
+    },
+    "result": {
+        "id": "potato",
+        "components": {
+            "custom_name": [{"text":"Corrupt Potato","italic":false,"color":"#bd0000"}],
+            "minecraft:rarity": "epic",
+            "food": {"can_always_eat":true,"nutrition":1,"saturation":1},
+            "consumable": {"on_consume_effects":[{"type":"apply_effects","effects":[{"id":"instant_health","duration":1,"amplifier":1},{"id":"strength","duration":200,"amplifier":1}]},{"type":"apply_effects","effects":[{"id":"resistance","duration":200,"amplifier":3}]}]},
+            "lore": [[{"italic":false,"color":"white","text":""}],[{"italic":false,"color":"white","text":""},{"bold":true,"text":"Passives"}],[{"italic":false,"color":"white","text":""},{"color":"red","text":"  "},{"color":"dark_red","text":"- Strength II","extra":[{"italic":true,"text":" "},"(10s)"]}],[{"italic":false,"color":"white","text":""},{"color":"green","text":"  - Instant Health I"}],[{"italic":false,"color":"white","text":""},{"color":"#422fb1","text":"  "},{"color":"blue","text":"- Resistance","extra":[{"italic":true,"text":" "},"(10s)"]}],[{"italic":false,"color":"white","text":""}],[{"italic":false,"color":"white","text":""},{"color":"white","bold":true,"text":"Abilities"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":" - When consumed, freeze nearby"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":"   players and entrap them for 7 seconds"}],[{"italic":false,"color":"white","text":""},{"color":"gold","text":""}]],
+            "item_model": "infused_potatoes:corrupt_potato"
+            
+         },
+         "count": 1
+            
+    }
+        
+}
+        

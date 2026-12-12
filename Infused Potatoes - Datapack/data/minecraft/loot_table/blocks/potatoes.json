@@ -1,0 +1,182 @@
+{
+  "type": "minecraft:block",
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potato"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "minecraft:potatoes",
+        "state": {
+          "age": "7"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:apply_bonus",
+            "enchantment": "minecraft:fortune",
+            "formula": "minecraft:binomial_with_bonus_count",
+            "parameters": {
+              "extra": 3,
+              "probability": 0.5714286
+            }
+          },
+          "name": "minecraft:potato"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "minecraft:potatoes",
+        "state": {
+          "age": "7"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.02
+          },
+          "name": "minecraft:poisonous_potato"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:test_instance_block",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.05
+          },
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "item_model": "infused_potatoes:infused_potato",
+              "custom_name": [
+                "",
+                {
+                  "color": "#db8bcb",
+                  "text": "I"
+                },
+                {
+                  "color": "#ce8bbf",
+                  "text": "n"
+                },
+                {
+                  "color": "#c08cb2",
+                  "text": "f"
+                },
+                {
+                  "color": "#b38da5",
+                  "text": "u"
+                },
+                {
+                  "color": "#a68d98",
+                  "text": "s"
+                },
+                {
+                  "color": "#998e8c",
+                  "text": "e"
+                },
+                {
+                  "color": "#8c8f7f",
+                  "text": "d"
+                },
+                {
+                  "color": "#7e8f72",
+                  "text": " "
+                },
+                {
+                  "color": "#719066",
+                  "text": "P"
+                },
+                {
+                  "color": "#649059",
+                  "text": "o"
+                },
+                {
+                  "color": "#57914c",
+                  "text": "t"
+                },
+                {
+                  "color": "#49923f",
+                  "text": "a"
+                },
+                {
+                  "color": "#3c9233",
+                  "text": "t"
+                },
+                {
+                  "color": "#2f9326",
+                  "text": "o"
+                }
+              ],
+              "lore": [
+                [
+                  {
+                    "italic": false,
+                    "color": "white",
+                    "text": ""
+                  },
+                  "The Infused Potato is just like any other Potato, but with"
+                ],
+                [
+                  {
+                    "italic": false,
+                    "color": "white",
+                    "text": ""
+                  },
+                  "a slight twist.. The Potato is glowing.. glimmering with bright pink"
+                ],
+                [
+                  {
+                    "italic": false,
+                    "color": "white",
+                    "text": ""
+                  },
+                  "and lush green streaks. Legend beholds, that this potato is"
+                ],
+                [
+                  {
+                    "italic": false,
+                    "color": "white",
+                    "text": ""
+                  },
+                  "the main key to..",
+                  {
+                    "italic": true,
+                    "text": " Crafting More types Infused Potatoes"
+                  }
+                ]
+              ],
+              "custom_data": {
+                "potato": "infused"
+              }
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:blocks/potatoes"
+}

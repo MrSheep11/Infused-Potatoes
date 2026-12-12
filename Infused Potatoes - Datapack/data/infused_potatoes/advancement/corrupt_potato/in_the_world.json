@@ -1,0 +1,12 @@
+{
+    "criteria": {
+        "alive": {
+            "trigger": "minecraft:tick",
+            "conditions": {
+            }
+        }
+    },
+    "rewards": {
+        "experience": 0
+    }
+}

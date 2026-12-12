@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "description": ["",{"color":"#FFABEE","text":"I"},{"color":"#F6ADE5","text":"n"},{"color":"#EDAEDC","text":"f"},{"color":"#E4B0D4","text":"u"},{"color":"#DBB2CB","text":"s"},{"color":"#D2B4C2","text":"e"},{"color":"#C9B5B9","text":"d "},{"color":"#B7B9A8","text":"P"},{"color":"#AEBB9F","text":"o"},{"color":"#A5BC96","text":"t"},{"color":"#9CBE8D","text":"a"},{"color":"#93C084","text":"t"},{"color":"#8AC27C","text":"o"},{"color":"#81C373","text":"e"},{"color":"#78C56A","text":"s \n"},{"color":"gray","text":"MrSh3ep\n"}],
+
+        "pack_format":104,
+        "min_format": 75,
+        "max_format": 104
+
+    }
+}
