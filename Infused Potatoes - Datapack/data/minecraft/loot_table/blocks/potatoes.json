@@ -131,42 +131,7 @@
                 }
               ],
               "lore": [
-                [
-                  {
-                    "italic": false,
-                    "color": "white",
-                    "text": ""
-                  },
-                  "The Infused Potato is just like any other Potato, but with"
-                ],
-                [
-                  {
-                    "italic": false,
-                    "color": "white",
-                    "text": ""
-                  },
-                  "a slight twist.. The Potato is glowing.. glimmering with bright pink"
-                ],
-                [
-                  {
-                    "italic": false,
-                    "color": "white",
-                    "text": ""
-                  },
-                  "and lush green streaks. Legend beholds, that this potato is"
-                ],
-                [
-                  {
-                    "italic": false,
-                    "color": "white",
-                    "text": ""
-                  },
-                  "the main key to..",
-                  {
-                    "italic": true,
-                    "text": " Crafting More types Infused Potatoes"
-                  }
-                ]
+              ["",{"color":"gray","text":"","extra":[{"bold":true,"text":"This Potato Has No abilities\n"},"Use the ",{"italic":true,"text":"Infused Potato"}," to craft all other types of Infused Potatoes! "]},"\n"]
               ],
               "custom_data": {
                 "potato": "infused"
